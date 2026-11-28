@@ -1,1 +1,1 @@
-# F-Singer-FR-Studio-Voicebank-FSV-
+# FSV（FR Studio Voicebank/F Singer）
