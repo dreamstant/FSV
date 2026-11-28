@@ -1,5 +1,4 @@
 # FSV（FR Studio Voicebank/F Singer）
-F Singer
 
 An Open Voicebank Format & Standard for Singing Voice Synthesis
 
